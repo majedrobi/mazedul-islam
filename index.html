@@ -5,7 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Mazedul Islam (Majed Robi) — Finance, Oracle EBS R12 &amp; AI Automation</title>
   <meta name="description" content="Executive Accounts Officer at Partex Cables Limited (Partex Star Group). Oracle EBS R12, AI Finance Automation, Data Cleaning, Excel MIS &amp; Web Apps." />
-  <meta name="theme-color" content="#0B1020" />
+    <meta name="theme-color" content="#0B1020" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://majedrobi.github.io/mazedul-islam/" />
+  <meta property="og:site_name" content="Mazedul Islam — Portfolio" />
+  <meta property="og:title" content="Mazedul Islam (Majed Robi) — Finance, Oracle EBS R12 &amp; AI Automation" />
+  <meta property="og:description" content="Executive Accounts Officer at Partex Cables Limited (Partex Star Group). Oracle EBS R12 (AP, AR, CM, INV, OM, PUR), Excel MIS Automation, Data Cleaning &amp; Live AI Web Apps." />
+  <meta property="og:image" content="https://majedrobi.github.io/mazedul-islam/og-preview.png" />
+  <meta property="og:image:secure_url" content="https://majedrobi.github.io/mazedul-islam/og-preview.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mazedul Islam — AI Finance Architect &amp; Executive Accounts Officer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mazedul Islam (Majed Robi) — Finance, Oracle EBS R12 &amp; AI Automation" />
+  <meta name="twitter:description" content="Executive Accounts Officer at Partex Cables Limited (Partex Star Group). Oracle EBS R12, AI Finance Automation, Excel MIS &amp; Web Apps." />
+  <meta name="twitter:image" content="https://majedrobi.github.io/mazedul-islam/og-preview.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&family=Outfit:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -239,8 +254,8 @@
     .crimson-glow { position: absolute; inset: -14% -10% -8% -10%; z-index: -1; background: radial-gradient(ellipse 46% 52% at 50% 42%, rgba(220,38,38,0.58), transparent 68%), radial-gradient(ellipse 34% 40% at 75% 24%, rgba(255,85,26,0.46), transparent 65%); animation: cPulse 6s ease-in-out infinite alternate; }
     @keyframes cPulse { from { transform: scale(1); } to { transform: scale(1.06) translateY(-10px); } }
     .crimson-grid { display: grid; grid-template-columns: 1fr 350px 1fr; align-items: center; gap: 24px; margin-bottom: 24px; }
-    .crimson-portrait { aspect-ratio: 3/4; max-height: 450px; border-radius: 22px; overflow: hidden; border: 2px solid var(--accent); box-shadow: 0 0 85px rgba(255,85,26,0.42); }
-    .crimson-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+    .crimson-portrait { width: 100%; max-width: 350px; aspect-ratio: 3/4; max-height: 450px; min-height: 0; border-radius: 22px; overflow: hidden; border: 2px solid var(--accent); box-shadow: 0 0 85px rgba(255,85,26,0.42); isolation: isolate; }
+    .crimson-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
     .crimson-pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; border-top: 1px solid rgba(255,255,255,0.16); padding-top: 16px; }
     .c-pillar { padding: 14px; border-radius: 14px; background: linear-gradient(135deg, rgba(255,85,26,0.16), rgba(245,158,11,0.08)); border: 1px solid rgba(255,85,26,0.34); transition: transform 0.2s; }
     .c-pillar:hover { transform: translateY(-5px); }
@@ -448,7 +463,7 @@
       .oracle-grid { grid-template-columns: repeat(3, 1fr); }
       .crimson-pillars { grid-template-columns: repeat(2, 1fr); }
       .pill-nav { display: none; }
-      .portrait-card, .styled-portrait, .cyber-holo, .crimson-portrait { margin: 0 auto; max-width: 390px; height: auto; }
+      .portrait-card, .styled-portrait, .cyber-holo, .crimson-portrait { width: 100%; margin: 0 auto; max-width: 390px; }
     }
     @media (max-width: 680px) {
       .svc-grid, .proj-grid, .cred-grid, .crimson-pillars { grid-template-columns: 1fr; }
@@ -1654,8 +1669,6 @@
     }
     img {
       image-rendering: auto;
-      -webkit-backface-visibility: hidden;
-      backface-visibility: hidden;
     }
     .radial-eq {
       contain: layout style;
@@ -1705,7 +1718,7 @@
     <!-- TOP FLOATING DASHBOARD NAV -->
     <header class="top-nav">
       <a href="#top" class="brand">
-        <img decoding="async" id="navBadge" alt="Majed Robi logo" />
+        <img decoding="sync" id="navBadge" alt="Majed Robi logo" />
         <span>Mazedul Islam<small>Finance · Oracle EBS · AI</small></span>
       </a>
       <nav class="pill-nav" id="pillNav" aria-label="Primary navigation">
@@ -1751,7 +1764,7 @@
               <div class="social-row" id="socHero1"></div>
             </div>
             <div class="portrait-stage"><div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="portrait-card m-float-a">
-              <img decoding="async" id="heroP1" alt="Mazedul Islam studio portrait" />
+              <img decoding="sync" fetchpriority="high" id="heroP1" alt="Mazedul Islam studio portrait" />
               <div class="p-badge"><span><strong>Oracle EBS R12</strong> · 6 Modules</span><span style="color:#F5C76B; font-weight:800;">AI Builder</span></div>
             </div></div>
           </div>
@@ -1768,7 +1781,7 @@
               </div>
               <div class="social-row" id="socHero2"></div>
             </div>
-            <div class="portrait-stage"><div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="fiber-orb m-float-b"><img decoding="async" id="heroP2" alt="Mazedul Islam studio portrait" /></div></div>
+            <div class="portrait-stage"><div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="fiber-orb m-float-b"><img decoding="sync" fetchpriority="high" id="heroP2" alt="Mazedul Islam studio portrait" /></div></div>
             <div class="px-kpi-col">
               <div class="kpi-lux k-teal">
                 <div class="kpi-ico">AI</div>
@@ -1797,7 +1810,7 @@
                 <div class="hero-name-big name-crimson">Mazedul<br/>Islam</div>
                 <h1 class="hero-sub-h1" style="font-family:var(--font-display); font-size:clamp(1.55rem,2.6vw,2.2rem); line-height:1.06; margin-top:8px;">AI Finance <em style="font-family:var(--font-serif); color:#FBBF24;">Architect</em></h1>
               </div>
-              <div class="portrait-stage"><div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="crimson-portrait m-float-a"><img decoding="async" id="heroP3" alt="Mazedul Islam studio portrait" /></div></div>
+              <div class="portrait-stage"><div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="crimson-portrait m-float-a"><img decoding="sync" fetchpriority="high" id="heroP3" alt="Mazedul Islam studio portrait" /></div></div>
               <div>
                 <h2 style="font-family:var(--font-display); font-size:1.5rem; margin-bottom:10px;">Finance comes first. AI multiplies the speed.</h2>
                 <p style="color:var(--muted); margin-bottom:16px;">Corporate accounting, automated Excel MIS, data cleaning &amp; modern AI web apps.</p>
@@ -1832,7 +1845,7 @@
             <div class="portrait-stage">
               <div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
               <div class="px-card m-float-b" id="pxCard">
-                <img decoding="async" id="heroP4" alt="Mazedul Islam studio portrait" />
+                <img decoding="sync" fetchpriority="high" id="heroP4" alt="Mazedul Islam studio portrait" />
                 <div class="p-badge"><span><strong>AI × Finance</strong></span><span style="color:#FBBF24; font-weight:800;">Live Build</span></div>
               </div>
             </div>
@@ -1867,7 +1880,7 @@
                 <a class="btn btn-lg btn-accent btn-3d-sheen" href="https://www.linkedin.com/in/mazedulislamrobi" target="_blank" rel="noopener noreferrer">Hire Me →</a>
               </div>
             </div>
-            <div class="portrait-stage"><div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="cyber-holo m-float-a"><img decoding="async" id="heroP5" alt="Mazedul Islam studio portrait" /><div class="scanline"></div></div></div>
+            <div class="portrait-stage"><div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><div class="cyber-holo m-float-a"><img decoding="sync" fetchpriority="high" id="heroP5" alt="Mazedul Islam studio portrait" /><div class="scanline"></div></div></div>
           </div>
         </div>
       </section>
@@ -1939,7 +1952,7 @@
             <div class="portrait-stage">
               <div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
               <div class="styled-portrait m-float-a">
-                <img decoding="async" id="aiEditorialImg" alt="Mazedul Islam AI editorial portrait" />
+                <img decoding="sync" id="aiEditorialImg" alt="Mazedul Islam AI editorial portrait" />
               </div>
             </div>
           </div>
@@ -1953,7 +1966,7 @@
             <div class="portrait-stage">
               <div class="portrait-aura" aria-hidden="true"><i></i><i></i><div class="radial-eq"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
               <div class="styled-portrait m-float-b">
-                <img decoding="async" id="aboutStandingImg" alt="Mazedul Islam executive standing portrait" />
+                <img decoding="sync" id="aboutStandingImg" alt="Mazedul Islam executive standing portrait" />
               </div>
             </div>
             <div>
@@ -1989,8 +2002,8 @@
                 <p class="pricing-sub" id="priceSubCopy">No fixed dummy prices — every tier displays <strong>৳ 0 / $ 0</strong> until we review your exact scope. Message directly for a transparent custom quote in BDT or USD.</p>
               </div>
               <div class="lang-toggle" role="group" aria-label="Pricing language switch">
-                <button type="button" id="pLangEn" class="active">EN</button>
-                <button type="button" id="pLangBn">বাংলা</button>
+                <button type="button" id="pLangEn" class="active" aria-label="Switch pricing language to English">EN</button>
+                <button type="button" id="pLangBn" aria-label="Switch pricing language to Bengali">বাংলা</button>
               </div>
             </div>
             <div class="price-grid" id="priceGrid"></div>
@@ -2013,17 +2026,17 @@
               <h3 style="font-family:var(--font-display); margin-bottom:12px;">Animated Corporate Email Signature</h3>
               <div class="sig-anim-wrap"><div class="sig-box" id="sigBox"></div></div>
               <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;">
-                <button class="btn btn-accent btn-sm" id="copySigBtn" type="button">Copy HTML</button>
-                <button class="btn btn-sm" id="dlSigBtn" type="button">Download .html</button>
+                <button class="btn btn-accent btn-sm" id="copySigBtn" type="button" aria-label="Copy email signature HTML">Copy HTML</button>
+                <button class="btn btn-sm" id="dlSigBtn" type="button" aria-label="Download email signature HTML">Download .html</button>
                 <span id="sigMsg" style="font-size:0.75rem; color:var(--accent); align-self:center;"></span>
               </div>
             </div>
             <form class="panel" id="contactForm" novalidate>
               <h3 style="font-family:var(--font-display); margin-bottom:10px;">Send Direct Email Draft (mailto)</h3>
-              <div class="field"><label>Your Name *</label><input id="fName" required placeholder="Your name or company" /></div>
-              <div class="field"><label>Your Email *</label><input id="fEmail" type="email" required placeholder="you@company.com" /></div>
-              <div class="field"><label>Subject *</label><input id="fSubj" required placeholder="AI Automation / Hiring / Data Cleaning" /></div>
-              <div class="field"><label>Message / Problem *</label><textarea id="fMsg" required placeholder="Share your problem or custom theory..."></textarea></div>
+              <div class="field"><label for="fName">Your Name *</label><input id="fName" required placeholder="Your name or company" /></div>
+              <div class="field"><label for="fEmail">Your Email *</label><input id="fEmail" type="email" required placeholder="you@company.com" /></div>
+              <div class="field"><label for="fSubj">Subject *</label><input id="fSubj" required placeholder="AI Automation / Hiring / Data Cleaning" /></div>
+              <div class="field"><label for="fMsg">Message / Problem *</label><textarea id="fMsg" required placeholder="Share your problem or custom theory..."></textarea></div>
               <div style="display:flex; gap:10px; flex-wrap:wrap;">
                 <button class="btn btn-accent" type="submit">Send Email (mailto) →</button>
                 <a class="btn btn-wa" href="https://wa.me/8801867998158" target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -2062,10 +2075,10 @@
     <footer>
       <div class="footer-inner">
         <div style="display:flex; align-items:center; gap:12px;">
-          <img decoding="async" id="footerBadge" alt="Majed Robi logo" style="width:44px; height:44px; border-radius:50%; border:2px solid var(--accent);" />
+          <img decoding="sync" id="footerBadge" alt="Majed Robi logo" style="width:44px; height:44px; border-radius:50%; border:2px solid var(--accent);" />
           <div><strong style="font-family:var(--font-display); display:block;">Mazedul Islam (Majed Robi)</strong><span style="font-size:0.76rem; color:var(--muted);">Partex Cables Limited (Partex Star Group) · Rupganj, Narayanganj, Bangladesh</span></div>
         </div>
-        <span style="font-size:0.76rem; color:var(--muted);">© 2026 Mazedul Islam · Zero localStorage · 5 Auto-Rotating Themes</span>
+        <span style="font-size:0.76rem; color:var(--muted);">© 2026 Mazedul Islam · Portfolio &amp; Official CV · 5 Auto-Rotating Themes</span>
       </div>
     </footer>
   </div>
@@ -2073,8 +2086,8 @@
   <!-- BOTTOM-LEFT AUTO-ROTATE THEME TIMER + SKIP / PAUSE -->
   <div class="rotate-pill" id="rotatePill">
     <span id="rotateText">Next theme: 60s</span>
-    <button id="skipThemeBtn" type="button">Skip ⏭</button>
-    <button id="pauseThemeBtn" type="button">Pause</button>
+    <button id="skipThemeBtn" type="button" aria-label="Skip to next theme">Skip ⏭</button>
+    <button id="pauseThemeBtn" type="button" aria-label="Pause theme auto-rotation">Pause</button>
   </div>
 
   <!-- CV MODAL (FULL PROFESSIONAL ATS CV + EMBEDDED REAL PDF DOWNLOAD) -->
@@ -2083,10 +2096,10 @@
       <div class="modal-head">
         <h3 style="font-family:var(--font-display);">Professional ATS CV — Mazedul Islam (Majed Robi)</h3>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <a class="btn btn-sm btn-cv btn-3d-sheen" id="dlCvPdfBtn" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgaHR0cDovL3d3dy5yZXBvcnRsYWIuY29tCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUiAvRjMgNCAwIFIKPj4KZW5kb2JqCjIgMCBvYmoKPDwKL0Jhc2VGb250IC9IZWx2ZXRpY2EgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YxIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKMyAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkIC9FbmNvZGluZyAvV2luQW5zaUVuY29kaW5nIC9OYW1lIC9GMiAvU3VidHlwZSAvVHlwZTEgL1R5cGUgL0ZvbnQKPj4KZW5kb2JqCjQgMCBvYmoKPDwKL0Jhc2VGb250IC9aYXBmRGluZ2JhdHMgL05hbWUgL0YzIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNSAwIG9iago8PAovQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA4IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgOCAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjcgMCBvYmoKPDwKL0F1dGhvciAoXChhbm9ueW1vdXNcKSkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MTIxOTA3MTUyNSswMCcwMCcpIC9DcmVhdG9yIChcKHVuc3BlY2lmaWVkXCkpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MTIxOTA3MTUyNSswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gd3d3LnJlcG9ydGxhYi5jb20pIAogIC9TdWJqZWN0IChcKHVuc3BlY2lmaWVkXCkpIC9UaXRsZSAoXChhbm9ueW1vdXNcKSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgNSAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjkgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMzQ0Mgo+PgpzdHJlYW0KR2F1SE0+QkFMaiZxODAxa2JmLUpKQyJJTmFPOktYKkZgblAzMHU0J2BhVEA2RmxBOSk0JEpxYGhuSW5rIj5UdXNIXnRnT1YxXltvUkpzZXBsYFdlc1c7Kjo0czFKdToxUD5PbCMrPyUuQ1g8dGwiKGhYU0FvSVpwVU1XSVk5VmxIa0MnLlkqV2BaQS1eNG9EdWVbLW1AIUssVDNbPDwydFhrQEJlOWI+SywzMk8maGBJTSpJLypOWC9bIj5JLnIwPHVTKy9hPENKQSsrTExHNmQrVDo/cnJhLjw1LWgpaCMmSkQlXE4nOytnYGNwakh1YEAqWThxZURTJlInWzQmZzg8Ji9nbiEkNXJJTF4vWGJOZVVeOTNyYjJYVj4xYzszaz5XSU4rLXA6TkFDZEtJU0FmPW85L3IuOzFdP0dPREFcMWdAMWpxVzVAImFhRixtXVsmc2Q/Yz5BblI/TiFTXE4oaTZQYTdiYlknYk43bllpNSw4UFBFaFNRTWNTbVtoX1FmLUN1PGw6U2liKCQnQGE5KHJNXUdhbl9UcGg7JT9DPkVrLSZbNE9ARGk7XEIyU1onSyw0UG1uNzc2Ykk7YDdKTTpIRm1nMjBKPS9cRGgoKyssNmsvJjBYMnBHLTkuVFFrSTRwQipYa2k8cWxFVDYzQXVMWzhybmE5IlI0PUBnPipZYD5qbmxTTSVjM3Vta1ZicVs3NGNlaC0yTUBgSjM6dGhwYGlmPSlwVVwhZkpxMmAvYj1FKDhRNEA7Rm9SPyNUNWZCblZocCZObWtpUiIwRkooaFxNWC9ScUlTSzQkRWdqLS03blhxMjtkR2xaOlRHQHAtN2slZlwsQjprKFFuWFpuVD9xLk4hRGQrXUxIYEMtWUFFWD0uMi1ZUWliWFUqKVI+L04uNzFvV25dSVIwR2QxQWtKdS0rNlw+Q2FVQWYyQlRfXTtdWV45U2FHTSlcJ0xuVUtzUzhKa3JOaSRLTDwoJ1Y5aEdpX0ZUbSFNVyoxPk1QM00zXEc4YEtCPGc1ImtpNldlKVRQbHIpVj5QX3FIISg7IUsrRFFbKWBvQGszcDc+U2lfMiw8aUpFQy46Tm9AIkgsTWQmZUVLJHJaW0FML20wWkZZcF09PSFIK10zZiY+aVs5RTgqUFZaQVYvW24yTDMvK3QtYFEjVGAsKyljO1w9RSU7ZF1DXz1zZ28uIW8rS2E4MilKPyJISFVsUy0qUz4nTzZxL2whbV1EKkRbXHAwRF48UE1sYnI0LWRXa0UtZEtwUkZvMEdqJ1wicm9lW0AySygtMSlgMnE9MnRNSWkwJCloVCVyZ0ciV01rQGRlNCpUOmtbUGJyPWJUOF9UOl9zcC1IYiROXjBvPEEqN2JxKC8/Im1jUTdAWmBKXFVkR1IicSlhSllucS9DY1w6N15GbFZfJFJAWCZIYlpSJCw6JGdCanAwZz1la1wraSQjcFkuWlAzLDItKk8yVi9mcVZfTzhJYGZmLEdVbDdHLjBvMEVGT3JvTkdNVCNfYVhLTk5DLmRnYlRYOG9nck8vWS8jQ25vWWkrJHUjWE9GbDRsVktlNWhzO1M1TTQuLGdSOiZtNGJzZDQ8bjIuZmBKZXNRcEY4VE1mLzkjcClRdF9JbkdFX2djPnRTZjlGMHFGNzFxamJSLkk7NGFQbUtUKjEoVidmZEJtaCNgZFsmITRALEctcjpPYjBTJmpkSGxRSWYuIzlpQXJNLUYiQCdXX2c6QzBwXW8obHA9Jk9cKjslKF1ANFdxLFNIZ1pnUGpgJ3JfLCJNaHE1PUVKaDE7cyZZbydqWWFWRWZiVnBmL0ZYSHJEMlB1SSpjWV87PV1HNTNtbXFLXlA4UmdLWVxfLWk1ajFfUCUsQSRFSHBwWjdmNSUsU08wZGZcWE1RPy5iP1JqPGxhMk9oLFBXIUgzLW0+JyYoSyEqZnR0RmA0UVFBUSEmbVEkXkxAQGpeLmssMysiPlBzQUloNyU3RChZXlJUVCNjWStSQWNINjxiPyZIbTAubTksVSZbLUttPVduc09xUyFZWmY2LGtxZDEiOUxbLExvRjtbLm1bcipnYT02R3VqOWQ2K25nUVRuaGAzcGcxUDA/NjxxTFwmXGFtamclPjhsLTIwQGMwK3BqZSM1bmhNNyxsVkcxVzAuOWJwUW5DVFovV1ojTiNQO0cxTiE3cT4yYSswcjFbTTlya2o1IlVmbExxUUskSEEzL2xnblthOGQ5UztAWShRTCUuME5gRCxlNnEtP0wyPCNJQFVAdEFMUVtBXlM6W11VNjU4KlhccD1OUyFITzRtJU0wNTpVLVhJQnU3aTMvNC5pcUlXMXEyUixgZWZUXVlpaTIoJS8wUidqIk0qV2BzNURuMXMwbT4rIywqW28za0FXTktvPi5hQSZxTE9pJyMzX3NJYCtyPkkhWVYpOmxSRSRXPiMyWE5OSldzSTJtVWVZY0AjJ2JnbSxYV2IxX0ZKalA/TC1YOEJqMEUrRy1PaFhALSFHOFYuOyojKT90Niw5NWtaNl1JLkQ2NllOIihMST1eVz8uRiNwSHMtQWswNGRZLEBJNl9QImE1SElGJT04M0tLbzEsTFBYVkZcLVRTJ0QmUEpPZGhaY1FTS2ZmWkM5Lk1eVTEhRydaQVpiREktLCNBKmheT2VKaGYkP0ZldEtjTWhnUHRwSEhDIWk1L2tbYFE8M0VTJlc8PzBuKE8yYykvclhMbidrNTdaPUJcbjkpOEVwU1kpYDBUIVA7KihFIkFNblJiQGBTLSRMMTJhXlciMVtOKzYoRTtYQkwsTixuOShWLi5eMTF1Oyg/ajdlLkNrZWQtKlchIzpFaCY0JT0/ZD9aaVI4PVRKcXFbZidfXDNxNFVNWjhRYWZGXy5VTm5bdW9dQU4sSTdeWVpgMi1lUTpgMyNqLyltcDRfX0pgOmQvVytkRVpsLileUFtmU1s+NVE2Si8sTF5GXGwsPHEqWkpiVyFmYjZxWjkzMlFqJ0hCMVEiV3EsZFQzTEZwaS5UQWg5YTRgI0ZELGdeZzlBRFRuVUNYYSYmL28qK0RVXyEtLTsnR0ZzI1pRJExpJF5nUzNKMVNNNTM7MStBTVBRKEhZdCw/bixGNm5yJlZpVWo/RWA/ZDZWbVVHU2UubFVFRU4lTDtQc0tWND8jW2FMKU5WWEc6Wy5NSTxFVkxEVDNVbE4qMiFcczdZWDFOW1k0TVhgO19CL3BcZmRCOz1oV0UwT3BiJWk/SFwpSF5DYkQxO3I4STZvNVFxSlZNJEAsSmZLTXRPYG8kKjdeWmNySGVsTnI5JmZXLzo5Yj1nc0pUZlI6W21YcFtCWSwxaVQ/XmExMFgwMzs0WFpwOWJYaCwmRjROZ0c/K2VOOlRtSEZuVCFoWWBNWy8rYEUsbSVBR1dZXFZtaSRRQlUoIikkY2clUV9NLSxxSTlpT3BuRSguIz5oODBQZF11VFtlTFBscUwza14rXDkiYlBdU2I3OW1UbjM/K1hAIzQpdT4sa3A5OlVsWUBEMk5kRURncUE3LmpmSW0hKilDNUBcUGpTV15pZEdZOEtmRCxHP08vQWM9TmVERFxHMXMkTmZiRFBBUUpWaTtvc0I7XTlYJHA0R2pVSWsmZCVQLiFBcy4hPWs2QWRIXEclXCEoVTRXPnBDKUFOTTczT1Q4Y15FImxIMF1icjdNUm4oZS5YPFUzVTxKYz85VDBLXzRvbStmS2pdY3BUZ2tRVjc3PDk4TDQ0Xm5vMltRZFs1JilgTkpLSy1HP0U/KmwrVSdyRG1YX2RKSCNXLSJMKV0/MmJcPFI2JSZSKUYvNjtFI15YYzRCLyNuY1NeSGRIZyhUXlAmSS0idFg2VnE1WEtMQjNoUj48ISdRY1lraS4wWSgpNF5xUjdcKTA+XFM7UiZAbkgtN1suNkU3U2FrbTs7VC5RL2FSZypVczUyTGBlJT1zPVEjYiRJWGNnSktGYGpFb3FRVyI2cmUqOHFmTW8+KCNDPS9ePjNaZTxGZkpQITlaUDxeR3RmUEooODUoaGFbRDooamlvO3ROM1c4P3BuVkhQWVNKM1VAPVEvPmNBP18pTUN0XThrLkdeVWhrZ2IpaWRfPyJmb2ZMKT5UVmdGY1IxVmZmWWtGOi4mcl48QDZPbyVsZ1QsSzU2U25wW3U1ViJBLW1ZZzkjKzArMDtDL1kjVGIjYCUhdTY2WzRhI3JZIVJTRm9GJmI2TD00R3JHLWVEWUNIb2w1UUQoOFdTRixgI0QuYiYlK2l1b3BfKmtTPG5Ca1VHXyJDX188aUVsX1g4MFIvZW9UJW8mIkVUTltWSWUvcV1oaFJDcTRsKnJbXjlmbT5vUTRlKT8vJVZPP15FU1w3NGxCaCVcKXFLaFVUREIuMzJEbSJNR1lOWWs9KyVfPzltIShGJDAwOCc2QElyJS1DRm5cdWE8XExbQE04UGQoWmMpKFk1TnF0ZkNdcSI/KEg5azFMU1RjNlZYJXRmXXIkUUFMLCNFT0VQV0pPNzs4SWs/M25nMDRKVS1EcXQtZ1dXbSw2OG46V0IwZjRYU1k6VGMhblUyZ1ZyVkQ6REtmQiM2QVE5cUN+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDEwCjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA3MyAwMDAwMCBuIAowMDAwMDAwMTI0IDAwMDAwIG4gCjAwMDAwMDAyMzEgMDAwMDAgbiAKMDAwMDAwMDM0MyAwMDAwMCBuIAowMDAwMDAwNDI2IDAwMDAwIG4gCjAwMDAwMDA2MjkgMDAwMDAgbiAKMDAwMDAwMDY5NyAwMDAwMCBuIAowMDAwMDAwOTgwIDAwMDAwIG4gCjAwMDAwMDEwMzkgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8MTU4ODU3NzIxN2FmYTcxNTllYjYxZTE4YmExMTMxOWQ+PDE1ODg1NzcyMTdhZmE3MTU5ZWI2MWUxOGJhMTEzMTlkPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKGh0dHA6Ly93d3cucmVwb3J0bGFiLmNvbSkKCi9JbmZvIDcgMCBSCi9Sb290IDYgMCBSCi9TaXplIDEwCj4+CnN0YXJ0eHJlZgo0NTcyCiUlRU9GCg==" download="Mazedul_Islam_ATS_CV.pdf">⬇ Download PDF</a>
-          <button class="btn btn-sm btn-accent btn-3d-sheen" onclick="window.print()" type="button">🖨 Print / Save PDF</button>
-          <button class="btn btn-sm" id="dlCvHtmlBtn" type="button">Download .html</button>
-          <button class="close-x" data-close="cvModal" type="button">×</button>
+          <a class="btn btn-sm btn-cv btn-3d-sheen" id="dlCvPdfBtn" href="./Mazedul_Islam_CV.pdf" download="Mazedul_Islam_CV.pdf" aria-label="Download Official CV PDF">⬇ Download PDF</a>
+          <button class="btn btn-sm btn-accent btn-3d-sheen" id="printCvPdfBtn" type="button" aria-label="Print or Save Official CV PDF">🖨 Print / Save PDF</button>
+          <button class="btn btn-sm" id="dlCvHtmlBtn" type="button" aria-label="Download CV as HTML">Download .html</button>
+          <button class="close-x" data-close="cvModal" type="button" aria-label="Close CV Modal">×</button>
         </div>
       </div>
       <div id="cvDoc" class="cv-sheet">
@@ -2156,7 +2169,7 @@
   <!-- SERVICE / PROJECT DETAIL MODAL -->
   <div class="modal-bg" id="detailModal">
     <div class="modal">
-      <div class="modal-head"><h3 id="dmTitle" style="font-family:var(--font-display);">Details</h3><button class="close-x" data-close="detailModal" type="button">×</button></div>
+      <div class="modal-head"><h3 id="dmTitle" style="font-family:var(--font-display);">Details</h3><button class="close-x" data-close="detailModal" type="button" aria-label="Close Details Modal">×</button></div>
       <div id="dmBody"></div>
     </div>
   </div>
@@ -2176,8 +2189,8 @@
         </div>
         <div class="svc-head-right">
           <div class="lang-toggle" role="group" aria-label="Language switch">
-            <button type="button" id="langEnBtn" class="active">EN</button>
-            <button type="button" id="langBnBtn">বাংলা</button>
+            <button type="button" id="langEnBtn" class="active" aria-label="Switch service details to English">EN</button>
+            <button type="button" id="langBnBtn" aria-label="Switch service details to Bengali">বাংলা</button>
           </div>
           <button class="close-x" id="svcCloseBtn" type="button" aria-label="Close Service Dashboard">×</button>
         </div>
@@ -2199,7 +2212,7 @@
           <button class="close-x" id="caseCloseBtn" type="button" aria-label="Close Case Study">×</button>
         </div>
       </div>
-      <iframe class="case-frame" id="caseFrame" title="Interactive Case Study" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+      <iframe class="case-frame" id="caseFrame" title="Interactive Case Study" sandbox="allow-scripts allow-forms"></iframe>
     </div>
   </div>
 
@@ -2704,6 +2717,26 @@
       /* CV MODAL */
       function openCv() { document.getElementById("cvModal").classList.add("open"); }
       ["cvTopBtn", "cvH1", "cvH2", "cvH3", "cvH4", "cvH5"].forEach(function (id) { var el = document.getElementById(id); if (el) el.addEventListener("click", openCv); });
+      document.getElementById("printCvPdfBtn").addEventListener("click", function () {
+        var pdfUrl = "./Mazedul_Islam_CV.pdf";
+        var oldFrame = document.getElementById("cvPrintFrame");
+        if (oldFrame) oldFrame.remove();
+        var f = document.createElement("iframe");
+        f.id = "cvPrintFrame";
+        f.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden;";
+        f.src = pdfUrl;
+        f.onload = function () {
+          try {
+            f.contentWindow.focus();
+            f.contentWindow.print();
+          } catch (err) {
+            var w = window.open(pdfUrl, "_blank", "noopener");
+            if (!w) window.print();
+          }
+        };
+        f.onerror = function () { window.print(); };
+        document.body.appendChild(f);
+      });
       document.getElementById("dlCvHtmlBtn").addEventListener("click", function () {
         var doc = "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>Mazedul_Islam_CV</title></head><body style='max-width:780px;margin:24px auto;font-family:Arial,sans-serif;'>" + document.getElementById("cvDoc").innerHTML + "</body></html>";
         var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([doc], { type: "text/html" })); a.download = "Mazedul_Islam_ATS_CV.html"; a.click();
